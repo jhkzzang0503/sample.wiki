@@ -34,7 +34,7 @@
 8. 비밀값(비밀번호 · 키 · 토큰)을 레포 · 커밋 · PR · 이슈 · 릴리스 기록 · 채팅에 쓰기 — **키 이름으로만** 말한다
    - 예: `BOARD_DB_PASSWORD`, `BOARD_JWT_SECRET`, GitHub 토큰
 9. 환경별 설정 · 비밀값 파일을 산출물에 포함하기
-10. 산출물 파일 이름 변경 — `board-demo-backend.jar`, `board-demo-frontend.zip` 고정
+10. 산출물 파일 이름 변경 — `board-demo-backend.jar`, `board-demo-frontend.tar.gz` 고정
 
 ## 2. 이름 규칙
 
@@ -113,7 +113,7 @@
 - 변경 내역: (직전 같은 종류 태그 대비 요약)
 - 산출물
   - board-demo-backend.jar · <MB> · sha256 <값>
-  - board-demo-frontend.zip · <MB> · sha256 <값>
+  - board-demo-frontend.tar.gz · <MB> · sha256 <값>
 - 반영: ______ · 결과 ______   ← 릴리스 담당이 채움
 ```
 
